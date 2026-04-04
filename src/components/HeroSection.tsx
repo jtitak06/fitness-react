@@ -20,7 +20,7 @@ const HeroSection = () => {
           <div className="flex justify-center md:justify-end">
             <img
               src={heroImage}
-              alt="FitStudio owner"
+              alt="Carley Newton, Group Fitness owner"
               className="max-h-[75vh] object-contain drop-shadow-2xl"
               width={768}
               height={1024}

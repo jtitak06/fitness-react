@@ -29,7 +29,7 @@ const Index = () => {
       <footer className="section-gradient-dark py-10 border-t">
         <div className="container max-w-6xl mx-auto px-4 text-center">
           <p className="text-muted-foreground text-sm">
-            © {new Date().getFullYear()} FitStudio. All rights reserved.
+            © {new Date().getFullYear()} Carley Newton Group Fitness. All rights reserved.
           </p>
         </div>
       </footer>

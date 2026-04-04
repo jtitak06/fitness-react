@@ -15,7 +15,7 @@ const BenefitsSection = () => {
       <div className="container max-w-6xl mx-auto px-4">
         <div className="text-center mb-14">
           <h2 className="text-3xl md:text-4xl font-extrabold text-foreground mb-4">
-            Why <span className="text-primary">FitStudio</span>?
+            Why <span className="text-primary">Carley Newton Group Fitness</span>?
           </h2>
           <p className="text-muted-foreground max-w-xl mx-auto">
             We're more than a gym — we're the reason you look forward to working out.
