@@ -22,6 +22,7 @@ const Index = () => {
       </nav>
 
       <HeroSection />
+      <BenefitsSection />
       <ClassesSection />
       <InstructorsSection />
       <ScheduleSection />
