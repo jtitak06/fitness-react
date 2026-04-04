@@ -1,16 +1,40 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import HeroSection from "@/components/HeroSection";
+import ClassesSection from "@/components/ClassesSection";
+import InstructorsSection from "@/components/InstructorsSection";
+import ScheduleSection from "@/components/ScheduleSection";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
+const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
+    <div className="min-h-screen">
+      {/* Navigation */}
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b">
+        <div className="container max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+          <a href="#" className="text-xl font-bold">
+            Fit<span className="text-primary">Studio</span>
+          </a>
+          <div className="hidden md:flex gap-8 text-sm font-medium">
+            <a href="#classes" className="text-muted-foreground hover:text-foreground transition-colors">Classes</a>
+            <a href="#instructors" className="text-muted-foreground hover:text-foreground transition-colors">Instructors</a>
+            <a href="#schedule" className="text-muted-foreground hover:text-foreground transition-colors">Schedule</a>
+          </div>
+        </div>
+      </nav>
+
+      <HeroSection />
+      <ClassesSection />
+      <InstructorsSection />
+      <ScheduleSection />
+
+      {/* Footer */}
+      <footer className="bg-secondary py-10">
+        <div className="container max-w-6xl mx-auto px-4 text-center">
+          <p className="text-secondary-foreground/70 text-sm">
+            © {new Date().getFullYear()} FitStudio. All rights reserved.
+          </p>
+        </div>
+      </footer>
     </div>
   );
 };
-
-const Index = PlaceholderIndex;
 
 export default Index;
