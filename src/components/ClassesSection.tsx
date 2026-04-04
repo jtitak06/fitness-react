@@ -1,8 +1,5 @@
 import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
+  Accordion, AccordionContent, AccordionItem, AccordionTrigger,
 } from "@/components/ui/accordion";
 
 const classes = [
@@ -20,7 +17,7 @@ const classes = [
 
 const ClassesSection = () => {
   return (
-    <section id="classes" className="py-20 md:py-28 bg-background">
+    <section id="classes" className="py-20 md:py-28 section-gradient-warm">
       <div className="container max-w-3xl mx-auto px-4">
         <h2 className="text-4xl md:text-5xl text-center mb-4">
           Our <span className="text-primary">Classes</span>
@@ -30,18 +27,10 @@ const ClassesSection = () => {
         </p>
         <Accordion type="single" collapsible className="w-full space-y-2">
           {classes.map((cls, i) => (
-            <AccordionItem
-              key={i}
-              value={`class-${i}`}
-              className="border rounded-lg px-4 bg-card"
-            >
-              <AccordionTrigger className="text-lg font-semibold hover:no-underline">
-                {cls.title}
-              </AccordionTrigger>
+            <AccordionItem key={i} value={`class-${i}`} className="border rounded-lg px-4 bg-card">
+              <AccordionTrigger className="text-lg font-semibold hover:no-underline">{cls.title}</AccordionTrigger>
               <AccordionContent className="pb-4">
-                <p className="text-sm font-medium text-primary mb-1">
-                  Instructor: {cls.instructor}
-                </p>
+                <p className="text-sm font-medium text-primary mb-1">Instructor: {cls.instructor}</p>
                 <p className="text-muted-foreground">{cls.description}</p>
               </AccordionContent>
             </AccordionItem>

@@ -2,12 +2,11 @@ import heroImage from "@/assets/hero-owner.png";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-secondary">
+    <section className="relative min-h-[90vh] flex items-center overflow-hidden section-gradient-dark">
       <div className="container max-w-6xl mx-auto px-4 pt-20">
         <div className="grid md:grid-cols-2 gap-8 items-center">
-          {/* Left: Headline + CTA */}
           <div className="space-y-8">
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-secondary-foreground leading-[1.1]">
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-foreground leading-[1.1]">
               Your Best Self{" "}
               <span className="text-primary">Starts Here.</span>
             </h1>
@@ -18,8 +17,6 @@ const HeroSection = () => {
               Explore Classes
             </a>
           </div>
-
-          {/* Right: Owner image */}
           <div className="flex justify-center md:justify-end">
             <img
               src={heroImage}

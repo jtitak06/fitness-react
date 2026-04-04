@@ -7,7 +7,6 @@ import ScheduleSection from "@/components/ScheduleSection";
 const Index = () => {
   return (
     <div className="min-h-screen">
-      {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b">
         <div className="container max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
           <a href="#" className="text-xl font-bold">
@@ -27,10 +26,9 @@ const Index = () => {
       <InstructorsSection />
       <ScheduleSection />
 
-      {/* Footer */}
-      <footer className="bg-secondary py-10">
+      <footer className="section-gradient-dark py-10 border-t">
         <div className="container max-w-6xl mx-auto px-4 text-center">
-          <p className="text-secondary-foreground/70 text-sm">
+          <p className="text-muted-foreground text-sm">
             © {new Date().getFullYear()} FitStudio. All rights reserved.
           </p>
         </div>
